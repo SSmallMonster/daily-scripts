@@ -1,0 +1,6 @@
+# 构建产物
+.build/
+dist/
+# 图标由 scripts/build.sh 在首次构建时生成
+Resources/AppIcon.icns
+.DS_Store
